@@ -3,13 +3,13 @@ https://github.com/ArduPilot/ardupilot/commit/5c1e4776a3753b01634bfd3cebd36edae0
 
 # How to Use
 ## Linux console
-> cd ardupilot/ArduCopter
+`cd ardupilot/ArduCopter`
 
-> sim_vehicle.py --console
+`sim_vehicle.py --console`
 
 ## Mavproxy console
-> script commands/graph
+`script commands/graph`
 
-> script commands/arm
+`script commands/arm`
 
 # Flight Sequence
