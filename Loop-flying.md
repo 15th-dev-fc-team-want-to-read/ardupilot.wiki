@@ -1,6 +1,6 @@
 # 概要
 
-ループ飛行をGuidedモードで実行するLuaスクリプト。
+ループ飛行をGuidedモードで実行するLuaスクリプト。直径約20mのループ。
 
 https://ja.wikipedia.org/wiki/%E6%9B%B2%E6%8A%80%E9%A3%9B%E8%A1%8C#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Loop1.gif
 
@@ -8,14 +8,15 @@ https://ja.wikipedia.org/wiki/%E6%9B%B2%E6%8A%80%E9%A3%9B%E8%A1%8C#/media/%E3%83
 
 1. テイクオフ
 2. 高度20mまで上昇
-3. 北方向に10m/secで巡行。Guidedモードの速度ターゲットを使用。ピッチ角-30deg
+3. 北方向に10m/secで巡行。Guidedモードの角度ターゲットを使用。ピッチ角-30deg
 4. 12deg/secでピッチアップ。ピッチ角+30degに移行。Guidedモードのレートターゲットを使用（新規追加I/F）
-5. 南方向に10m/secで巡行。Guidedモードの速度ターゲットを使用。ピッチ角+30deg
+5. 南方向に10m/secで巡行。Guidedモードの角度ターゲットを使用。ピッチ角+30deg
 6. 60deg/secでピッチアップ。背面飛行。ピッチ角-30degに移行。Guidedモードのレートターゲットを使用（新規追加I/F）
 7. (3)に戻る
 
 # Commits
-https://github.com/ArduPilot/ardupilot/commit/5c1e4776a3753b01634bfd3cebd36edae070902e
+* https://github.com/ArduPilot/ardupilot/commit/5c1e4776a3753b01634bfd3cebd36edae070902e
+* https://github.com/ArduPilot/ardupilot/commit/82110497a1ca3c727c334311b57897fd3f12f376
 
 # 実行方法
 ## Linux console
