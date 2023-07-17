@@ -1,10 +1,14 @@
 # 概要
 
-ループ飛行をGuidedモードで実行するLuaスクリプト。直径約20mのループ。
+ループ飛行をGuidedモードで実行するLuaスクリプト。直径約20mの横長のループ飛行。
 
+イメージ
 https://ja.wikipedia.org/wiki/%E6%9B%B2%E6%8A%80%E9%A3%9B%E8%A1%8C#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Loop1.gif
 
 # シーケンス
+
+![loop drawio](https://github.com/15th-dev-fc-team-want-to-read/ardupilot/assets/80562175/a0f961b7-4743-4f2e-a430-ce4b1fbb2936)
+
 
 1. テイクオフ
 2. 高度20mまで上昇
