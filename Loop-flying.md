@@ -17,6 +17,10 @@ https://ja.wikipedia.org/wiki/%E6%9B%B2%E6%8A%80%E9%A3%9B%E8%A1%8C#/media/%E3%83
 6. 160deg/secでピッチアップ。背面飛行。ピッチ角-30degに移行。Guidedモードのレートターゲットを使用（新規追加I/F）
 7. (3)に戻る
 
+Mission Plannerイメージ（背面飛行中）
+![image](https://github.com/15th-dev-fc-team-want-to-read/ardupilot/assets/80562175/d1a24ab2-906d-49b9-892b-b0a3735ff3d0)
+
+Mavproxy graphイメージ
 ![image](https://github.com/15th-dev-fc-team-want-to-read/ardupilot/assets/80562175/f92ef121-2899-46ab-93eb-a75902de5174)
 
 # 依存関係
@@ -27,25 +31,41 @@ https://github.com/ArduPilot/ardupilot/compare/master...15th-dev-fc-team-want-to
 
 # ブランチ
 
-ArduCopter/libraries/AP_Scripting/examples/copter-fly-loop.lua
-
 https://github.com/ArduPilot/ardupilot/compare/master...15th-dev-fc-team-want-to-read:ardupilot:loop_flying_asakuma
 
+Luaスクリプトは以下を使用する。
+
+ArduCopter/libraries/AP_Scripting/examples/copter-fly-loop.lua
+
 # 実行方法
-## Linux console
+## Luaスクリプトの配置（初回のみ）
 `cd ardupilot/ArduCopter`
 
 `mkdir scripts`
 
 `cp ../libraries/AP_Scripting/examples/copter-fly-loop.lua scripts/`
 
+## SITLを実行
 `sim_vehicle.py --console`
 
-## Mavproxy console
+## Luaスクリプトを有効化（初回のみ）
+Mavproxyコンソールで以下を実行
+
 `param set SCR_ENABLE 1`
 
-Reboot sim_vehicle.py
+## sim_vehicle.pyを再起動（初回のみ）
+`sim_vehicle.py --console`
+
+## Mavproxyグラフを表示（オプション）
+Mavproxyコンソールで以下を実行
 
 `script commands/graph`
+
+## Mission Plannerを起動
+
+## GPSが有効になるまで待つ
+
+## アーミング
+Mavproxyコンソールで以下を実行
 
 `script commands/arm`
